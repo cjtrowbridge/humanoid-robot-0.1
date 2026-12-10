@@ -1,0 +1,16 @@
+code:
+  max_lines: 400
+  roots: [scripts, robot]
+  languages:
+    .go:
+      adapter: go
+      comment_pattern: '(?://[^\n]*|(?s:/\*.*?\*/))'
+    .html:
+      adapter: html
+      comment_pattern: '<!--[\s\S]*?-->'
+    .py:
+      adapter: python
+      comment_pattern: '(?:#[^\n]*|(?s:""".*?"""|\x27\x27\x27.*?\x27\x27\x27))'
+    .sh:
+      adapter: shell
+      comment_pattern: '#[^\n]*'

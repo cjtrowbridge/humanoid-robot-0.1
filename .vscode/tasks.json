@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "options": {"cwd": "${workspaceFolder}"},
+  "tasks": [
+    {"label": "Deploy to robot", "type": "process", "command": "bash", "args": ["scripts/deploy.sh"], "problemMatcher": []},
+    {"label": "Build robot service", "type": "process", "command": "bash", "args": ["scripts/build-robot.sh"], "problemMatcher": []},
+    {"label": "Check bootstrap", "type": "process", "command": "python3", "args": ["scripts/bootstrap.py", "--check"], "problemMatcher": []},
+    {"label": "Apply bootstrap", "type": "process", "command": "python3", "args": ["scripts/bootstrap.py"], "problemMatcher": []}
+  ]
+}

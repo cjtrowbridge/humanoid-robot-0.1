@@ -1,0 +1,5 @@
+# Host deployment contract
+pipeline_id: robot-deployment
+entrypoint: scripts/deploy.sh
+status: telemetry-only
+deployment: deferred
